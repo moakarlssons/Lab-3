@@ -1,0 +1,66 @@
+/* GRUNDINSTÄLLNINGAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Hela body*/
+
+body {
+    background-color: rgb(187, 197, 181);
+    font-family: Helvetica, Arial, sans-serif;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background-color: #AEC4D4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.logo img {
+    width: 100px;
+    height: 70px;
+}
+
+/* MOBILMENY */
+
+.header-nav {
+    display: none;
+    width: 100%;
+}
+
+.header-nav.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-nav li {
+    padding-block: 8px;
+}
+
+.header-nav a {
+    color: #000;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    cursor: pointer;
+    background-color: transparent;
+    border: 0;
+    font-size: 20px;
+    padding: 10px 15px;
+}

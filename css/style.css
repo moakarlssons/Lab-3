@@ -30,6 +30,10 @@ header {
     height: 70px;
 }
 
+.header-nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
 /* MOBILMENY */
 
 .header-nav {

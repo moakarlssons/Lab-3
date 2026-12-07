@@ -104,14 +104,29 @@ header {
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-
 }
 
 .questions h2 {
     text-align: center;
 }
 
+/*Laboration 3.2*/
 
+.technique {
+    margin: 40px;
+    background-color: #679077;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+}
 
 /* STÖRRE SKÄRMAR */
 @media (min-width: 768px) {
